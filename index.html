@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoX Pro | Professional Stopwatch</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            <img src="images/logo.png" alt="Logo">
+
+            <h2>ChronoX</h2>
+
+        </div>
+
+        <button id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </nav>
+
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Professional Stopwatch</h1>
+
+            <p>
+                Precision Timing with Lap Analytics
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Stopwatch -->
+
+    <section class="container">
+
+        <div class="stopwatch-card">
+
+            <div class="status">
+
+                <span id="statusDot"></span>
+
+                <span id="statusText">
+
+                    Ready
+
+                </span>
+
+            </div>
+
+            <div class="live-time">
+
+                <h3 id="currentDate"></h3>
+
+                <h2 id="currentClock"></h2>
+
+            </div>
+
+            <div class="timer">
+
+                <span id="hours">00</span>
+
+                :
+
+                <span id="minutes">00</span>
+
+                :
+
+                <span id="seconds">00</span>
+
+                .
+
+                <span id="milliseconds">000</span>
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="startBtn">
+
+                    <i class="fa-solid fa-play"></i>
+
+                    Start
+
+                </button>
+
+                <button id="pauseBtn">
+
+                    <i class="fa-solid fa-pause"></i>
+
+                    Pause
+
+                </button>
+
+                <button id="lapBtn">
+
+                    <i class="fa-solid fa-flag"></i>
+
+                    Lap
+
+                </button>
+
+                <button id="resetBtn">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Reset
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="box">
+
+                <h3>Total Laps</h3>
+
+                <p id="totalLaps">0</p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>Fastest Lap</h3>
+
+                <p id="fastestLap">--</p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>Slowest Lap</h3>
+
+                <p id="slowestLap">--</p>
+
+            </div>
+
+            <div class="box">
+
+                <h3>Average Lap</h3>
+
+                <p id="averageLap">--</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Lap History -->
+
+        <div class="laps">
+
+            <div class="lap-header">
+
+                <h2>Lap History</h2>
+
+                <div>
+
+                    <button id="exportBtn">
+
+                        Export CSV
+
+                    </button>
+
+                    <button id="clearBtn">
+
+                        Clear
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Lap</th>
+
+                        <th>Time</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="lapTableBody">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 ChronoX Pro | SkillCraft Technology Internship Task 2
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

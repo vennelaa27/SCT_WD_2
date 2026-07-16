@@ -1,0 +1,451 @@
+/* ==========================
+   Google Font & Reset
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#08111f;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+nav{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(15px);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+.logo h2{
+    color:#38bdf8;
+}
+
+#themeBtn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    background:#38bdf8;
+    color:#fff;
+    font-size:18px;
+    transition:.3s;
+}
+
+#themeBtn:hover{
+    transform:rotate(180deg);
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero{
+    height:50vh;
+    background:url("images/background.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.65);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:52px;
+}
+
+.hero-content p{
+    margin-top:15px;
+    font-size:20px;
+    color:#ddd;
+}
+
+/* ==========================
+   Main Container
+========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:60px 0;
+}
+
+/* ==========================
+   Stopwatch Card
+========================== */
+
+.stopwatch-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.status{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+#statusDot{
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:#22c55e;
+}
+
+.live-time{
+    margin:25px 0;
+}
+
+.timer{
+    font-size:60px;
+    font-weight:700;
+    letter-spacing:3px;
+    margin:25px 0;
+    color:#38bdf8;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+.buttons button{
+    padding:14px 28px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    background:#38bdf8;
+    color:#fff;
+    transition:.3s;
+}
+
+.buttons button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(56,189,248,.4);
+}
+
+/* ==========================
+   Statistics
+========================== */
+
+.stats{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.box h3{
+    margin-bottom:12px;
+}
+
+.box p{
+    font-size:28px;
+    color:#38bdf8;
+    font-weight:700;
+}
+
+/* ==========================
+   Lap Section
+========================== */
+
+.laps{
+    margin-top:45px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:18px;
+    padding:30px;
+}
+
+.lap-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+.lap-header button{
+    padding:10px 18px;
+    margin-left:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#38bdf8;
+    color:#fff;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#38bdf8;
+    padding:15px;
+}
+
+td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer{
+    margin-top:50px;
+    padding:25px;
+    text-align:center;
+    background:#050b14;
+    color:#bbb;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.timer{
+    font-size:36px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+.buttons button{
+    width:100%;
+}
+
+.lap-header{
+    flex-direction:column;
+    gap:15px;
+}
+
+.logo h2{
+    font-size:20px;
+}
+
+}
+/* ==========================
+   Light Theme
+========================== */
+
+body.light{
+    background:#f5f7fb;
+    color:#111;
+}
+
+body.light nav{
+    background:rgba(255,255,255,.9);
+}
+
+body.light .stopwatch-card,
+body.light .box,
+body.light .laps{
+    background:#ffffff;
+    color:#111;
+}
+
+body.light footer{
+    background:#dfe6ee;
+    color:#222;
+}
+
+body.light table{
+    color:#111;
+}
+
+body.light td{
+    border-bottom:1px solid #ddd;
+}
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.stopwatch-card{
+
+animation:fadeUp .8s ease;
+
+}
+
+.box{
+
+animation:fadeUp 1s ease;
+
+}
+
+.laps{
+
+animation:fadeUp 1.2s ease;
+
+}
+.box{
+
+background:rgba(255,255,255,.08);
+
+padding:25px;
+
+border-radius:18px;
+
+text-align:center;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.box:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 15px 35px rgba(56,189,248,.35);
+
+}
+.hero{
+
+height:50vh;
+
+background:
+
+linear-gradient(
+
+-45deg,
+
+#020617,
+
+#1e3a8a,
+
+#0f172a,
+
+#2563eb
+
+);
+
+background-size:400% 400%;
+
+animation:gradientMove 10s infinite;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+}
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
